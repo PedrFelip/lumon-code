@@ -20,3 +20,4 @@ omarchy theme set "Lumon Code"
 Select **United In Severance** in the background picker to use the animated wallpaper.
 
 Based on [Lumon by OldJobobo](https://github.com/OldJobobo/omarchy-lumon-theme) as shipped by [Omarchy](https://github.com/omacom/omarchy).
+# lumon-code
